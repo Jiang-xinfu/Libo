@@ -14,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
     messageBox.classList.remove('hidden');
 
     // 2. 修改标题文字
-    greeting.innerText = "太棒了！你成功触发了 JS！";
+    greeting.innerText = "以后我要随便在这里做点什么";
 
     // 3. 随机改变背景颜色 (添加内联样式覆盖原来的 CSS 渐变)
     // 生成随机的色相值
