@@ -1,17 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的演示网站</title>
+    <!-- 引入 CSS 文件 -->
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <p>
-    s111
-  </p>
+    <div class="container">
+        <header>
+            <h1 id="greeting">你好，欢迎来到我的网站！</h1>
+            <p class="subtitle">这是一个使用 HTML, CSS 和 JS 构建的极简页面。</p>
+        </header>
 
+        <main>
+            <button id="actionBtn" class="btn">点击我改变颜色</button>
+            <div id="messageBox" class="hidden">🎉 恭喜你，JavaScript 运行成功！</div>
+        </main>
+
+        <footer>
+            <p>© 2024 Jiang-xinfu. Powered by HTML/CSS/JS.</p>
+        </footer>
+    </div>
+
+    <!-- 引入 JS 文件 -->
+    <script src="script.js"></script>
 </body>
-
 </html>
