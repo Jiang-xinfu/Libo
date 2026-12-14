@@ -6,21 +6,21 @@
 // 它们可以改成从网络接口实时取——而组件那边照样一个字都不用动。
 
 export const home = {
-  heroTitle: "关于我",
-  heroSubtitle: "项目，创意，灵感，心得，我的作品",
+  heroTitle: "sb郭沛汶",
+  heroSubtitle: "sb郭沛汶sb郭沛汶",
   featuredWork: {
-    kicker: "作品",
-    title: "文字实验室",
-    copy: "拼音和情绪，挖掘中文里的细节",
-    linkLabel: "打开作品",
+    kicker: "sb郭沛汶",
+    title: "sb郭沛汶",
+    copy: "sb郭沛汶",
+    linkLabel: "sb郭沛汶",
   },
   identity: {
-    motto: "已识乾坤大，尤怜草木青",
-    learning: "零到全栈",
+    motto: "9191991919199191",
+    learning: "13131313313",
   },
 };
 
 export const textLab = {
-  heroTitle: "文字实验室",
-  heroSubtitle: "拼音和情绪，挖掘中文里的细节",
+  heroTitle: "78877878787",
+  heroSubtitle: "67676767676767676767",
 };
